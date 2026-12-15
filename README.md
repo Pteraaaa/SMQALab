@@ -62,6 +62,26 @@ $ npm run test:e2e
 $ npm run test:cov
 ```
 
+## Task 2 - Load Testing
+
+Jalankan server pada terminal pertama.
+
+```powershell
+npm run start:dev
+```
+
+Jalankan load test dari root proyek pada terminal kedua dengan k6 yang sudah terpasang.
+
+```powershell
+k6 run test-load.js
+```
+
+- Endpoint `GET http://localhost:3030/games`, dengan jeda 0,5 detik per iterasi.
+- Beban 0 ke 50 VU selama 15 detik, bertahan 30 detik, lalu turun ke 0 selama 15 detik.
+- Threshold `p(95)<250ms` dan tingkat kegagalan `<2%`.
+- Hasil lokal 4.507 request, p95 2,29 ms, kegagalan 0%. Kedua threshold lulus.
+- Pengujian memakai k6 2.4.0. Versi 2.0.0 sesuai soal belum diuji.
+
 ## Deployment
 
 When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.

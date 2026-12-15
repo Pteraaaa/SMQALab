@@ -1,1 +1,1 @@
-{"version":3,"file":"transaction.model.js","sourceRoot":"","sources":["../../src/transactions/transaction.model.ts"],"names":[],"mappings":";;;AAAA,MAAa,gBAAgB;IAC3B,EAAE,CAAS;IACX,OAAO,CAAS;IAChB,OAAO,CAAS;IAChB,WAAW,CAAS;IACpB,KAAK,CAAS;IACd,UAAU,CAAgB;CAC3B;AAPD,4CAOC"}
+{"version":3,"file":"transaction.model.js","sourceRoot":"","sources":["../../src/transactions/transaction.model.ts"],"names":[],"mappings":";;;AAAA,MAAa,gBAAgB;IAC3B,EAAE,CAAU;IACZ,OAAO,CAAU;IACjB,OAAO,CAAU;IACjB,WAAW,CAAU;IACrB,KAAK,CAAU;IACf,UAAU,CAAiB;CAC5B;AAPD,4CAOC"}

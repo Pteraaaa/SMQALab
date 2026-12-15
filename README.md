@@ -47,6 +47,11 @@ $ npm run start:prod
 ## Run tests
 
 ```bash
+# Unit testing buat SMQA
+npm test -- transactions.service.spec.ts
+npm test -- games.service.spec.ts
+
+
 # unit tests
 $ npm run test
 

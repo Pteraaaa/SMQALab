@@ -23,7 +23,7 @@ describe('GamesService - Not Found Game', () => {
         );
     });
 
-    // Test c : Not Found Game
+    // TEST c : Not Found Game
     it('should throw NotFoundException when the requested game does not exist', async () => {
         const nonexistentGameId = 999;
         sqliteService.get.mockResolvedValue(undefined);
